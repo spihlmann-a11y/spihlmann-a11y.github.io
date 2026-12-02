@@ -1,5 +1,3 @@
 Final Assignment
-
 https://spihlmann-a11y.github.io/Final Assignment 335170.html
-
 Pseudo-3D racing game where you drive an F1-style car with the keyboard or hand tracking, answering six exam questions on Digital Business Models each lap by steering through the gate with the right answer, while wrong answers cost you penalty seconds.
